@@ -114,17 +114,9 @@ Medical-AI-Bias-and-Fairness/
 
 Adjust the structure above to match the files you actually upload. Avoid committing large datasets, model checkpoints, or private patient data to a public repository.
 
-## Limitations
 
-- The five centers are created by randomly distributing images from the available source folders; they do not automatically represent real-world hospitals or demographic groups.
-- The notebook's AUC and error-rate metrics assess predictive performance, not all dimensions of algorithmic fairness.
-- Results depend on the dataset, train/validation split, selected backbone, training duration, and hardware.
-- This project is for academic research and learning only. It is **not intended for clinical diagnosis or medical decision-making**.
 
 ## Authors
 
-Add the project team members and affiliations here.
+Mayur Patil and Lokesh Kumar
 
-## License
-
-Add the license you choose for this repository. Also ensure that the dataset license permits your intended use and redistribution.
